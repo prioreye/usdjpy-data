@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-06T18:46:58+00:00",
+  "checked_at": "2026-12-07T23:53:42+00:00",
   "series": {
     "fx": {
-      "value": 160.935,
-      "observed_at": "2026-12-04",
+      "value": 160.66,
+      "observed_at": "2026-12-07",
       "unit": "JPY/USD",
-      "source_url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261204.pdf",
+      "source_url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261207.pdf",
       "label": "日銀 17:00 JST 売買気配の中値",
-      "checked_at": "2026-12-06T18:46:58+00:00",
-      "last_success_at": "2026-12-06T18:46:58+00:00",
+      "checked_at": "2026-12-07T23:53:42+00:00",
+      "last_success_at": "2026-12-07T23:53:42+00:00",
       "status": "ok"
     },
     "fed": {
@@ -19,8 +19,8 @@
       "unit": "%",
       "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
       "label": "FRB FOMC政策金利・決定日",
-      "checked_at": "2026-12-06T18:46:58+00:00",
-      "last_success_at": "2026-12-06T18:46:58+00:00",
+      "checked_at": "2026-12-07T23:53:42+00:00",
+      "last_success_at": "2026-12-07T23:53:42+00:00",
       "status": "ok"
     },
     "boj": {
@@ -29,21 +29,21 @@
       "unit": "%",
       "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030a.pdf",
       "label": "日銀 政策金利・決定日",
-      "checked_at": "2026-12-06T18:46:58+00:00",
-      "last_success_at": "2026-12-06T18:46:58+00:00",
+      "checked_at": "2026-12-07T23:53:42+00:00",
+      "last_success_at": "2026-12-07T23:53:42+00:00",
       "status": "ok"
     },
     "bop": {
-      "value": -0.1875,
-      "services": -0.4569,
-      "income": 3.5535,
-      "observed_at": "2026-09-01",
-      "period": "2026-09",
+      "value": -0.5421,
+      "services": -0.327,
+      "income": 3.2149,
+      "observed_at": "2026-10-01",
+      "period": "2026-10",
       "unit": "trillion JPY/month",
-      "source_url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/preliminary/pg202609.htm",
+      "source_url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/preliminary/pg202610.htm",
       "label": "財務省 国際収支・月次速報（非季調）",
-      "checked_at": "2026-12-06T18:46:58+00:00",
-      "last_success_at": "2026-12-06T18:46:58+00:00",
+      "checked_at": "2026-12-07T23:53:42+00:00",
+      "last_success_at": "2026-12-07T23:53:42+00:00",
       "status": "ok"
     }
   },
