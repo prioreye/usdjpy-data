@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-10T00:59:19+00:00",
+  "checked_at": "2026-12-11T03:39:18+00:00",
   "series": {
     "fx": {
-      "value": 161.22,
-      "observed_at": "2026-12-09",
+      "value": 161.07,
+      "observed_at": "2026-12-10",
       "unit": "JPY/USD",
-      "source_url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261209.pdf",
+      "source_url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261210.pdf",
       "label": "日銀 17:00 JST 売買気配の中値",
-      "checked_at": "2026-12-10T00:59:19+00:00",
-      "last_success_at": "2026-12-10T00:59:19+00:00",
+      "checked_at": "2026-12-11T03:39:18+00:00",
+      "last_success_at": "2026-12-11T03:39:18+00:00",
       "status": "ok"
     },
     "fed": {
@@ -19,7 +19,7 @@
       "unit": "%",
       "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
       "label": "FRB FOMC政策金利・決定日",
-      "checked_at": "2026-12-10T00:59:19+00:00",
+      "checked_at": "2026-12-11T03:39:18+00:00",
       "last_success_at": "2026-12-08T21:58:49+00:00",
       "status": "error",
       "error": "ValueError: FOMC target range missing"
@@ -30,8 +30,8 @@
       "unit": "%",
       "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261030a.pdf",
       "label": "日銀 政策金利・決定日",
-      "checked_at": "2026-12-10T00:59:19+00:00",
-      "last_success_at": "2026-12-10T00:59:19+00:00",
+      "checked_at": "2026-12-11T03:39:18+00:00",
+      "last_success_at": "2026-12-11T03:39:18+00:00",
       "status": "ok"
     },
     "bop": {
@@ -43,15 +43,13 @@
       "unit": "trillion JPY/month",
       "source_url": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/preliminary/pg202610.htm",
       "label": "財務省 国際収支・月次速報（非季調）",
-      "checked_at": "2026-12-10T00:59:19+00:00",
-      "last_success_at": "2026-12-08T21:58:49+00:00",
-      "status": "error",
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "checked_at": "2026-12-11T03:39:18+00:00",
+      "last_success_at": "2026-12-11T03:39:18+00:00",
+      "status": "ok"
     }
   },
   "failed": [
-    "fed",
-    "bop"
+    "fed"
   ],
   "unavailable": {}
 }
